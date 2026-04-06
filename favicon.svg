@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+<rect width="256" height="256" rx="48" fill="#FFFFFF"/>
+<rect x="12" y="12" width="232" height="232" rx="36" fill="#F7F8FA" stroke="#D9DEE7" stroke-width="8"/>
+<path d="M58 70H104C129.405 70 150 90.5949 150 116V116C150 141.405 129.405 162 104 162H58V70Z" fill="#166534"/>
+<path d="M104 94H58V138H104C116.15 138 126 128.15 126 116C126 103.85 116.15 94 104 94Z" fill="#EAF4EC"/>
+<path d="M164 70H198L151 186H117L164 70Z" fill="#EA580C"/>
+<path d="M154 162H198V186H144L154 162Z" fill="#C2410C"/>
+<text x="128" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#667085">BUS NORTE CARGO</text>
+</svg>
